@@ -1,0 +1,8 @@
+streamlit
+pdfplumber
+pandas
+scikit-learn
+sentence-transformers
+scipy
+numpy
+reportlab
